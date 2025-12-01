@@ -1,2 +1,2 @@
 # bluesphere
-various bluesphere max patches
+this is a repository of all max patches i make for bluesphere tracks. in the cases where bluesphere either releases a song or have a performance with a max patch element to it, this is where you can find the source code for the max patches i use. if you adapt something i upload to this repository in your own work and publish it, i'd appreciate you putting "adapted from a max patch by Nisi Pulsewidth" in the notes, and i'd also like it if you'd message me what you did with my max patches.
